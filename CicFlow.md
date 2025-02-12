@@ -61,8 +61,9 @@ To match the flow which the CICFlowMeter exports, the duplicate features: `Mean 
 | 57  | **Total CWE Flag Count**                           | Combined count of CWE flags from both directions                        |
 | 58  | **Total ECE Flag Count**                           | Combined count of ECE flags from both directions                        |
 | 59  | **Download/Upload Ratio**                          | Ratio of downlink to uplink traffic                                     |
-| 60  | **Mean Packet Length (Forward)**                   | Average packet size from ingress traffic                                |
-| 61  | **Mean Packet Length (Backward)**                  | Average packet size from egress traffic                                  |
+| 60  | **Mean Flow Segment Length**                   | Average segment length |
+| 60  | **Mean Flow Segment Length (Forward)**                   | Average segment length from ingress traffic                                |
+| 61  | **Mean Flow Segment Length (Backward)**                  | Average segment length from egress traffic                                  |
 | 62  | **Forward Bytes in Bulk**                          | Total bytes sent in bulk from ingress traffic                                |
 | 63  | **Forward Packets in Bulk**                        | Total packets sent in bulk from ingress traffic                              |
 | 64  | **Forward Bulk Rate**                              | Rate at which data is sent in bulk from ingress traffic                      |
