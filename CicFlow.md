@@ -1,5 +1,3 @@
-To match the flow which the CICFlowMeter exports, the duplicate features: `Mean Packet Length` and `Fwd Header Length` are included in the export twice. When selecting the non-contaminant version (`-n` or `--no-contaminant-features`) these will not be exported as the other contaminant features.
-
 | No. | Feature Name                                       | Description                                                             |
 |-----|----------------------------------------------------|-------------------------------------------------------------------------|
 | 1   | **Flow ID**                                        | Unique identifier for the network flow                                  |
