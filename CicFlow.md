@@ -62,27 +62,27 @@ To match the flow which the CICFlowMeter exports, the duplicate features: `Mean 
 | 58  | **Total ECE Flag Count**                           | Combined count of ECE flags from both directions                        |
 | 59  | **Download/Upload Ratio**                          | Ratio of downlink to uplink traffic                                     |
 | 60  | **Mean Flow Segment Length**                   | Average segment length |
-| 60  | **Mean Flow Segment Length (Forward)**                   | Average segment length from ingress traffic                                |
-| 61  | **Mean Flow Segment Length (Backward)**                  | Average segment length from egress traffic                                  |
-| 62  | **Forward Bytes in Bulk**                          | Total bytes sent in bulk from ingress traffic                                |
-| 63  | **Forward Packets in Bulk**                        | Total packets sent in bulk from ingress traffic                              |
-| 64  | **Forward Bulk Rate**                              | Rate at which data is sent in bulk from ingress traffic                      |
-| 65  | **Backward Bytes in Bulk**                         | Total bytes received in bulk from egress traffic                              |
-| 66  | **Backward Packets in Bulk**                       | Total packets received in bulk from egress traffic                            |
-| 67  | **Backward Bulk Rate**                             | Rate at which data is received in bulk from egress traffic                    |
-| 68  | **Subflow Forward Packets**                        | Number of packets in the subflow from ingress traffic                        |
-| 69  | **Subflow Forward Bytes**                          | Number of bytes in the subflow from ingress traffic                          |
-| 70  | **Subflow Backward Packets**                       | Number of packets in the subflow from egress traffic                          |
-| 71  | **Subflow Backward Bytes**                         | Number of bytes in the subflow from egress traffic                            |
-| 72  | **Initial Window Bytes (Forward)**                 | Initial window size in bytes from ingress traffic                  |
-| 73  | **Initial Window Bytes (Backward)**                | Initial window size in bytes from egress traffic                 |
-| 74  | **Active Packets**                                 | Number of packets sent during active periods of flow                    |
-| 75  | **Minimum Forward Header Length**                  | Minimum header length from ingress traffic                          |
-| 76  | **Mean Active Time**                               | Average time in which the flow is actively sending data                 |
-| 77  | **Standard Deviation of Active Time**              | Variability in the active times of the flow                             |
-| 78  | **Maximum Active Time**                            | Longest time the flow was active without interruption                   |
-| 79  | **Minimum Active Time**                            | Shortest active period of the flow                                      |
-| 80  | **Mean Idle Time**                                 | Average time in which the flow is not actively sending data             |
-| 81  | **Standard Deviation of Idle Time**                | Variability in the idle times of the flow                               |
-| 82  | **Maximum Idle Time**                              | Longest idle time without any packets sent                              |
-| 83  | **Minimum Idle Time**                              | Shortest idle period of the flow                                        |
+| 61  | **Mean Flow Segment Length (Forward)**                   | Average segment length from ingress traffic                                |
+| 62  | **Mean Flow Segment Length (Backward)**                  | Average segment length from egress traffic                                  |
+| 63  | **Forward Bytes in Bulk**                          | Total bytes sent in bulk from ingress traffic                                |
+| 64  | **Forward Packets in Bulk**                        | Total packets sent in bulk from ingress traffic                              |
+| 65  | **Forward Bulk Rate**                              | Rate at which data is sent in bulk from ingress traffic                      |
+| 66  | **Backward Bytes in Bulk**                         | Total bytes received in bulk from egress traffic                              |
+| 67  | **Backward Packets in Bulk**                       | Total packets received in bulk from egress traffic                            |
+| 68  | **Backward Bulk Rate**                             | Rate at which data is received in bulk from egress traffic                    |
+| 69  | **Subflow Forward Packets**                        | Number of packets in the subflow from ingress traffic                        |
+| 70  | **Subflow Forward Bytes**                          | Number of bytes in the subflow from ingress traffic                          |
+| 71  | **Subflow Backward Packets**                       | Number of packets in the subflow from egress traffic                          |
+| 72  | **Subflow Backward Bytes**                         | Number of bytes in the subflow from egress traffic                            |
+| 73  | **Initial Window Bytes (Forward)**                 | Initial window size in bytes from ingress traffic                  |
+| 74  | **Initial Window Bytes (Backward)**                | Initial window size in bytes from egress traffic                 |
+| 75  | **Active Packets**                                 | Number of packets sent during active periods of flow                    |
+| 76  | **Minimum Forward Header Length**                  | Minimum header length from ingress traffic                          |
+| 77  | **Mean Active Time**                               | Average time in which the flow is actively sending data                 |
+| 78  | **Standard Deviation of Active Time**              | Variability in the active times of the flow                             |
+| 79  | **Maximum Active Time**                            | Longest time the flow was active without interruption                   |
+| 80  | **Minimum Active Time**                            | Shortest active period of the flow                                      |
+| 81  | **Mean Idle Time**                                 | Average time in which the flow is not actively sending data             |
+| 82  | **Standard Deviation of Idle Time**                | Variability in the idle times of the flow                               |
+| 83  | **Maximum Idle Time**                              | Longest idle time without any packets sent                              |
+| 84  | **Minimum Idle Time**                              | Shortest idle period of the flow                                        |
