@@ -5,3 +5,4 @@ Content table:
   - [[NfFlow]]
   - [[NTLFlow]]
   - [[CustomFlow]]
+  - [[CIDDS]]
