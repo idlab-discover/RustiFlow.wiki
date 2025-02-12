@@ -9,7 +9,7 @@
 | 7   | **Start Time**           | Timestamp When the Flow Started                     |
 | 8   | **End Time**             | Timestamp When the Flow Ended                       |
 | 9   | **Duration**             | Total Duration of the Flow in microseconds          |
-| 10  | **End of Flow ACK**      | Acknowledgement Flag at Flow End                    |
+| 10  | **TCP Normal Termination** | Indicating if flow terminated through the FIN handshake |
 | 11  | **Forward FIN Flag Count** | Number of FIN Flags from Ingress                  |
 | 12  | **Forward SYN Flag Count** | Number of SYN Flags from Ingress                  |
 | 13  | **Forward RST Flag Count** | Number of RST Flags from Ingress                  |
